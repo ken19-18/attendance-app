@@ -317,7 +317,7 @@ erDiagram
 ### 1. リポジトリのクローン
 
 ```bash
-git clone リポジトリURL
+git clone https://github.com/ken19-18/attendance-app.git
 cd attendance-app
 ```
 
