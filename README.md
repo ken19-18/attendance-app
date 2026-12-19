@@ -401,8 +401,8 @@ docker compose build laravel.test
 | 権限                 | メールアドレス    | パスワード |
 | -------------------- | ----------------- | ---------- |
 | ユーザー1 (一般)     | user1@example.com | password   |
-| 一般ユーザー2 (一般) | user2@example.com | password   |
-| ユーザー (管理者)    | admin@example.com | password   |
+| ユーザー2 (一般) | user2@example.com | password   |
+| ユーザー3 (管理者)    | user3@example.com | password   |
 
 ※ 上記はローカル環境での動作確認専用アカウントです。本番環境では使用しないでください。
 
