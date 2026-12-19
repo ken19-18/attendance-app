@@ -1,0 +1,16 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#8051
+    [34mall[39m: [
+      [34;4mApp\Models\AttendanceRecord[39;24m {#8053
+        [34muser_id[39m: [35m1[39m,
+        [34mtotal[39m: [35m92[39m,
+      },
+      [34;4mApp\Models\AttendanceRecord[39;24m {#8054
+        [34muser_id[39m: [35m2[39m,
+        [34mtotal[39m: [35m92[39m,
+      },
+      [34;4mApp\Models\AttendanceRecord[39;24m {#8055
+        [34muser_id[39m: [35m3[39m,
+        [34mtotal[39m: [35m92[39m,
+      },
+    ],
+  }
